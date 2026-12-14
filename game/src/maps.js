@@ -1,0 +1,83 @@
+// maps.js — the three campaign battles: terrain grids, deployments, objectives.
+// Terrain letters are defined in config.js (TERRAIN). Heroes deploy at `heroes`
+// in roster order; `foes` lists enemy class, name, and tile.
+
+export const MAPS = [
+  {
+    id: 'ford',
+    title: 'Map 1 · Ember Ford',
+    objective: 'Defeat every raider holding the ford.',
+    intro: 'Raiders hold the bridge. Take the forest and hills — cover wins fights.',
+    grid: [
+      '..f....w..f.',
+      '.ff..h.w....',
+      '....hh.w.f..',
+      '..f....b..h.',
+      'rrrrrrrrrrrr',
+      '..f....b..f.',
+      '....hh.w....',
+      '.ff....w..h.',
+      '..f..F.w..f.',
+    ],
+    heroes: [[1, 4], [1, 3], [0, 2], [0, 6], [1, 5]],
+    foes: [
+      { cls: 'brute',   name: 'Ghor',  x: 8,  y: 4 },
+      { cls: 'raider',  name: 'Vex',   x: 9,  y: 3 },
+      { cls: 'stinger', name: 'Pell',  x: 10, y: 5 },
+      { cls: 'hexer',   name: 'Mora',  x: 10, y: 2 },
+      { cls: 'raider',  name: 'Dain',  x: 9,  y: 6 },
+    ],
+  },
+  {
+    id: 'grove',
+    title: 'Map 2 · Ashen Grove',
+    objective: 'Break the grove ambush. Their shaman keeps them standing.',
+    intro: 'Thick woods, a fort to hold, and a shaman patching every wound you deal.',
+    grid: [
+      'f.f....f..F.',
+      '.fff.hh...f.',
+      'f....f..hh..',
+      '..hh..ff....',
+      '.f..F....f..',
+      '....ff..hh.f',
+      '..f....f....',
+      '.hh..ff..f..',
+      'f....f...ff.',
+    ],
+    heroes: [[1, 4], [1, 3], [0, 5], [0, 3], [1, 5]],
+    foes: [
+      { cls: 'brute',   name: 'Ghor',  x: 8,  y: 4 },
+      { cls: 'raider',  name: 'Vex',   x: 9,  y: 2 },
+      { cls: 'stinger', name: 'Pell',  x: 10, y: 6 },
+      { cls: 'hexer',   name: 'Mora',  x: 10, y: 3 },
+      { cls: 'shaman',  name: 'Ysol',  x: 11, y: 4 },
+      { cls: 'raider',  name: 'Dain',  x: 8,  y: 7 },
+    ],
+  },
+  {
+    id: 'keep',
+    title: "Map 3 · Warden's Keep",
+    objective: 'Storm the keep and bring down the Ash Warden.',
+    intro: 'Walls funnel you through two gates. The Warden blasts anyone who bunches up.',
+    grid: [
+      '..f..##..F..',
+      '.....#....f.',
+      '.hh..#.hh...',
+      '.....b......',
+      '..f..##..h..',
+      '.....#......',
+      '.hh..b..ff..',
+      '.....#....f.',
+      '..f..##..F..',
+    ],
+    heroes: [[1, 4], [1, 3], [0, 2], [0, 6], [1, 5]],
+    foes: [
+      { cls: 'warden',  name: 'Ash Warden', x: 9,  y: 4 },
+      { cls: 'brute',   name: 'Ghor',  x: 7,  y: 3 },
+      { cls: 'brute',   name: 'Ulf',   x: 7,  y: 6 },
+      { cls: 'stinger', name: 'Pell',  x: 10, y: 2 },
+      { cls: 'hexer',   name: 'Mora',  x: 10, y: 6 },
+      { cls: 'shaman',  name: 'Ysol',  x: 11, y: 4 },
+    ],
+  },
+];
